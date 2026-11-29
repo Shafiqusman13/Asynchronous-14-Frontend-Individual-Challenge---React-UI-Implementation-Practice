@@ -5,14 +5,14 @@ Program Studi / Mitra: Studi Independen Celerates
 
 ---
 
-## 📋 Deskripsi Proyek
+## Deskripsi Proyek
 Aplikasi web sederhana berbasis **ReactJS** yang dibuat untuk menampilkan daftar data mahasiswa dalam bentuk tabel interaktif serta fitur jam digital yang diperbarui secara *real-time*. Proyek ini mengimplementasikan konsep dasar **React Hooks** (`useState` dan `useEffect`) serta teknik *rendering* daftar data menggunakan metode array `.map()`.
 
 Seluruh data mahasiswa menggunakan *dummy data* statis yang dikelola langsung di dalam *state* React tanpa memerlukan koneksi *backend* maupun *database*.
 
 ---
 
-## ✨ Fitur Utama
+## Fitur Utama
 1. **Manajemen & Tampilan Data Mahasiswa (`useState` & `.map()`)**
    - Menyimpan 5 data *dummy* mahasiswa dalam bentuk *array of objects* menggunakan `useState`.
    - Menampilkan informasi total jumlah mahasiswa secara dinamis (`students.length`).
@@ -28,14 +28,14 @@ Seluruh data mahasiswa menggunakan *dummy data* statis yang dikelola langsung di
 
 ---
 
-## 🛠️ Teknologi yang Digunakan
+## Teknologi yang Digunakan
 - **ReactJS** (Vite Template)
 - **JavaScript (ES6+)**
 - **Vanilla CSS3**
 
 ---
 
-## 📁 Struktur Proyek
+## Struktur Proyek
 ```text
 student-management/
 ├── public/
@@ -68,20 +68,8 @@ npm run dev
 Buka browser dan akses tautan lokal yang muncul (umumnya http://localhost:5173/).
 
 Preview Tampilan Aplikasi
-(Opsional: Tambahkan screenshot hasil tampilan web kamu di sini dengan mengunggah gambar ke folder proyek atau menariknya langsung saat mengedit README di GitHub)
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/a56663c3-aef2-48a6-99d2-910cef088742" />
 
 Identitas Pembuat
 Nama: Shafiq Usman
-
 GitHub: @Shafiqusman13
-
-
----
-
-### Cara Menambahkan `README.md` ke GitHub
-Setelah membuat dan menyimpan file `README.md` di VS Code, jalankan perintah berikut di terminal untuk mengunggahnya ke repositori GitHub:
-
-```bash
-git add README.md
-git commit -m "Menambahkan dokumentasi README.md untuk laporan"
-git push origin main
