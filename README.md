@@ -46,30 +46,42 @@ student-management/
 ├── index.html
 ├── package.json
 └── README.md
-```text
+```
 
-Cara Menjalankan Proyek Secara Lokal
-Clone repositori ini:
+---
 
-Bash
-git clone [https://github.com/Shafiqusman13/Asynchronous-14-Frontend-Individual-Challenge---React-UI-Implementation-Practice.git](https://github.com/Shafiqusman13/Asynchronous-14-Frontend-Individual-Challenge---React-UI-Implementation-Practice.git)
-Masuk ke direktori proyek:
+## Cara Menjalankan Proyek Secara Lokal
 
-Bash
-cd Asynchronous-14-Frontend-Individual-Challenge---React-UI-Implementation-Practice
-Instal seluruh dependensi:
+1. **Clone repositori ini:**
+   ```bash
+   git clone https://github.com/Shafiqusman13/Asynchronous-14-Frontend-Individual-Challenge---React-UI-Implementation-Practice.git
+   ```
 
-Bash
-npm install
-Jalankan server pengembangan:
+2. **Masuk ke direktori proyek:**
+   ```bash
+   cd Asynchronous-14-Frontend-Individual-Challenge---React-UI-Implementation-Practice
+   ```
 
-Bash
-npm run dev
-Buka browser dan akses tautan lokal yang muncul (umumnya http://localhost:5173/).
+3. **Instal seluruh dependensi:**
+   ```bash
+   npm install
+   ```
 
-Preview Tampilan Aplikasi
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/a56663c3-aef2-48a6-99d2-910cef088742" />
+4. **Jalankan server pengembangan:**
+   ```bash
+   npm run dev
+   ```
 
-Identitas Pembuat
-Nama: Shafiq Usman
-GitHub: @Shafiqusman13
+5. Buka browser dan akses tautan lokal yang muncul (umumnya `http://localhost:5173/`).
+
+---
+
+## Preview Tampilan Aplikasi
+<img width="960" height="540" alt="Screenshot 2026-11-29 192759" src="https://github.com/user-attachments/assets/99bd0fc3-7ea6-4782-a85f-7bf04349b9a6" />
+
+
+---
+
+## Identitas Pembuat
+- **Nama:** Shafiq Usman
+- **GitHub:** [@Shafiqusman13](https://github.com/Shafiqusman13)
